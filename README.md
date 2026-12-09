@@ -1,5 +1,5 @@
 <div align="center">
-  <img src="assets/profile-banner-v2.png" alt="Hi, I’m Aishee — ML engineer and builder interested in NLP, search, and explainable AI" width="100%" />
+  <img src="assets/profile-banner-v2.png" alt="Hi, I’m Aishee — ML engineer and builder interested in NLP, search & retrieval, and explainable AI" width="100%" />
 
   <p>
     <a href="https://github.com/aishee-m"><img src="https://img.shields.io/badge/GitHub-aishee--m-24243e?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" /></a>
@@ -19,7 +19,7 @@ My interests sit at the intersection of **information retrieval, NLP, recommenda
 - **Previously at Instructify:** worked on RAG retrieval and Python/FastAPI services for an AI learning platform serving **50,000+ users** across 30 universities
 - **I care about:** reproducible experiments, thoughtful evaluation, clear documentation, and explainable results
 
-### Featured projects
+### Featured Projects
 
 <table>
 <tr>
@@ -28,7 +28,7 @@ My interests sit at the intersection of **information retrieval, NLP, recommenda
 **🎬 [Movie Recommender System](https://github.com/aishee-m/Movie-Recommender-System)**  
 *Collaborative project*
 
-Co-developed an explainable content-based recommender for approximately **9,957 movie and TV titles**. Compared TF-IDF and BM25 retrieval and explored NMF topics to help explain recommendations. Includes a technical report.
+Co-developed an explainable content-based recommender for approximately **9,957** movie and TV titles. Compared TF-IDF and BM25 retrieval and explored NMF topics to help explain recommendations. Includes a technical report.
 
 `Python` `TF-IDF` `BM25` `NMF`
 
@@ -61,9 +61,9 @@ Helped build a MERN prototype connecting product developers with potential inves
 **📈 [Customer Churn ML](https://github.com/aishee-m/customer-churn-ml)**  
 *Personal end-to-end ML project - In progress*
 
-Building a churn prediction system using the IBM Telco dataset (**7,043 customers**). Exploring customer behavior through EDA and preparing a reproducible modeling pipeline with imbalance-aware evaluation. Next up: baseline models, experiment tracking, and API deployment.
+Building a churn prediction system using the IBM Telco dataset (**7,043** customers). Exploring customer behavior through EDA and preparing a reproducible modeling pipeline with imbalance-aware evaluation. Next up: baseline models, experiment tracking, and API deployment.
 
-`Python` `pandas` `scikit-learn` `FastAPI (planned)`
+`Python` `pandas` `scikit-learn` `FastAPI`
 
 </td>
 </tr>
@@ -77,15 +77,15 @@ Building a churn prediction system using the IBM Telco dataset (**7,043 customer
 
 <!-- <p align="center"><sub>ML & evaluation · search and ranking · API development · databases · deployment</sub></p> -->
 
-### Research & interests
+### Research & Interests
 
-I contributed to **Dial-Defer (ACL 2026)**, investigating how to quantify and reduce conversational sycophancy in LLMs. My work included Python/PyTorch evaluation pipelines, metric computation, and analysis across multiple datasets and model families.
+I contributed to [**Dial-Defer (ACL 2026)**](https://aclanthology.org/2026.acl-long.2067/), investigating how to quantify and reduce conversational sycophancy in LLMs. My work included Python/PyTorch evaluation pipelines, metric computation, and analysis across multiple datasets and model families.
 
 I'm especially interested in the questions that come after “it works”: How do we measure relevance? Is the explanation faithful? Does a result generalize? What happens when the input is messy?
 
 ### Let's connect
 
-I'm always happy to chat about **applied ML, NLP, search/recommendations, research, or collaborative projects**.
+I'm always happy to chat about applied ML, NLP, search/recommendations, research, or collaborative projects.
 
 **[LinkedIn](https://www.linkedin.com/in/aishee-mondal/)**   **[Google Scholar](https://scholar.google.com/citations?view_op=list_works&hl=en&user=o-DEdjkAAAAJ)**   **[GitHub](https://github.com/aishee-m)**
 
