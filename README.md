@@ -1,5 +1,5 @@
 <div align="center">
-  <img src="assets/profile-banner.png" alt="Hi, I’m Aishee — ML engineer and builder interested in NLP, search, and explainable AI" width="100%" />
+  <img src="assets/profile-banner-v2.png" alt="Hi, I’m Aishee — ML engineer and builder interested in NLP, search, and explainable AI" width="100%" />
 
   <p>
     <a href="https://github.com/aishee-m"><img src="https://img.shields.io/badge/GitHub-aishee--m-24243e?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" /></a>
