@@ -87,6 +87,6 @@ I'm especially interested in the questions that come after “it works”: How d
 
 I'm always happy to chat about applied ML, NLP, search/recommendations, research, or collaborative projects.
 
-**[LinkedIn](https://www.linkedin.com/in/aishee-mondal/)**   **[Google Scholar](https://scholar.google.com/citations?view_op=list_works&hl=en&user=o-DEdjkAAAAJ)**   **[GitHub](https://github.com/aishee-m)**
+**[LinkedIn](https://www.linkedin.com/in/aishee-mondal/)**  |  **[Google Scholar](https://scholar.google.com/citations?view_op=list_works&hl=en&user=o-DEdjkAAAAJ)**  |  **[GitHub](https://github.com/aishee-m)**
 
 <!-- Replace YOUR_LINKEDIN_URL and YOUR_GOOGLE_SCHOLAR_URL with your real profile links. -->
