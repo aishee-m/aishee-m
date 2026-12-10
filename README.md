@@ -28,12 +28,13 @@ My interests sit at the intersection of **information retrieval, NLP, recommenda
 **🎬 [Movie Recommender System](https://github.com/aishee-m/Movie-Recommender-System)**  
 *Collaborative project*
 
-Co-developed an explainable content-based recommender for approximately **9,957** movie and TV titles. Compared TF-IDF and BM25 retrieval and explored NMF topics to help explain recommendations. Includes a technical report.
+Co-developed an explainable content-based recommender for **9,957** movie and TV titles. Compared TF-IDF and BM25 retrieval and explored NMF topics to help explain recommendations. Includes a technical report.
 
 `Python` `TF-IDF` `BM25` `NMF`
 
 </td>
 <td width="50%" valign="top">
+
 
 **🧠 ML & NLP Project Portfolio**  
 *Hands-on experiments and coursework*
@@ -48,6 +49,7 @@ Co-developed an explainable content-based recommender for approximately **9,957*
 <tr>
 <td width="50%" valign="top">
 
+
 **☕ [BuyMeCoffee](https://github.com/aishee-m/BuyMeCoffee)**  
 *Collaborative full-stack project*
 
@@ -57,6 +59,7 @@ Helped build a MERN prototype connecting product developers with potential inves
 
 </td>
 <td width="50%" valign="top">
+
 
 **📈 [Customer Churn ML](https://github.com/aishee-m/customer-churn-ml)**  
 *Personal end-to-end ML project - In progress*
